@@ -21,3 +21,10 @@
 - **Recommended structure / Git decision.** Keep the existing independent platform directories and build entries. Deliver the unified guide through this branch. Option B offers a common default entry if the owner later approves an ordinary Git update. A merge is optional for navigation and unnecessary for building either platform. No source relocation or branch merge was performed.
 - **Publication decision.** The source-only candidate passes this round's technical checks and can proceed to owner review for publication. Public visibility and the intended default review entry remain owner decisions. No included-file licensing blocker was identified; future restoration of excluded assets needs separate clearance.
 - **Limits / next owner.** The owner reviews the M06 branch, chooses whether to update main and authorizes any external sharing. Windows can rerun the 119-test JVM suite against the unchanged PICO tree. Hardware, picker, cross-device exchange, renderer fidelity and performance remain separate platform acceptance work.
+
+## 2026-11-29 / Mac / PICO interaction parity handoff
+
+- Added [the Chinese implementation handoff](PICO-INTERACTION-PARITY-HANDOFF.md) for the Codex instance developing the full PICO Space Pro application. The reference is committed Mac source at `cdc7c4a`, also present in public review snapshot `7a52488`.
+- Recorded supporting-hand coordinates, palm/back layers, tracking grace periods, UI hit priority/latching, pinch capture, optional legacy gestures, palette and brush-book actions, v3 editing constraints and acceptance cases. Uncommitted localization changes and physical-device claims are excluded from the specification.
+- This is a documentation handoff. No application code, models or textures were changed or added. The receiving developer must audit and build the full PICO app on their computer and distinguish JVM, emulator and hardware results.
+- Existing Swift and Kotlin source was sufficient to prepare the handoff. PICO CLI setup was not installed on this Mac. The handoff includes official environment prerequisites and the user-provided setup command for the receiving computer if needed.
