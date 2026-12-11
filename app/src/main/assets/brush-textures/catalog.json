@@ -1,0 +1,1613 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "brush": "Bubbles",
+      "aliases": [
+        "Bubbles"
+      ],
+      "guid": "89d104cd-d012-426b-b5b3-bbaee63ac43c",
+      "slot": "MainTex",
+      "asset": "brush-textures/0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9.png",
+      "size": 1587,
+      "sha256": "0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "BubbleWand",
+      "aliases": [
+        "BubbleWand",
+        "BubbleWand_16"
+      ],
+      "guid": "EBA3F993-F9A1-4D35-B84E-BB08F48981A4",
+      "slot": "MainTex",
+      "asset": "brush-textures/0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9.png",
+      "size": 1587,
+      "sha256": "0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "CelVinyl",
+      "aliases": [
+        "CelVinyl",
+        "CelVinyl_16"
+      ],
+      "guid": "700f3aa8-9a7c-2384-8b8a-ea028905dd8c",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Charcoal",
+      "aliases": [
+        "Charcoal",
+        "Charcoal_16"
+      ],
+      "guid": "fde6e778-0f7a-e584-38d6-89d44cee59f6",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Charcoal",
+      "aliases": [
+        "Charcoal",
+        "Charcoal_16"
+      ],
+      "guid": "fde6e778-0f7a-e584-38d6-89d44cee59f6",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "CoarseBristles",
+      "aliases": [
+        "CoarseBristles",
+        "CoarseBristles_15"
+      ],
+      "guid": "1161af82-50cf-47db-9706-0c3576d43c43",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "CoarseBristles",
+      "aliases": [
+        "CoarseBristles",
+        "CoarseBristles_0"
+      ],
+      "guid": "79168f10-6961-464a-8be1-57ed364c5600",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Comet",
+      "aliases": [
+        "Comet",
+        "Comet_16"
+      ],
+      "guid": "1caa6d7d-f015-3f54-3a4b-8b5354d39f81",
+      "slot": "AlphaMask",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Comet",
+      "aliases": [
+        "Comet",
+        "Comet_16"
+      ],
+      "guid": "1caa6d7d-f015-3f54-3a4b-8b5354d39f81",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "DanceFloor",
+      "aliases": [
+        "DanceFloor",
+        "DanceFloor_16"
+      ],
+      "guid": "6a1cf9f9-032c-45ec-311e-a6680bee32e9",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "DiamondHull",
+      "aliases": [
+        "DiamondHull",
+        "DiamondHull_16"
+      ],
+      "guid": "c8313697-2563-47fc-832e-290f4c04b901",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "DotMarker",
+      "aliases": [
+        "DotMarker"
+      ],
+      "guid": "d1d991f2-e7a0-4cf1-b328-f57e915e6260",
+      "slot": "MainTex",
+      "asset": "brush-textures/0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9.png",
+      "size": 1587,
+      "sha256": "0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Dots",
+      "aliases": [
+        "Dots"
+      ],
+      "guid": "6a1cf9f9-032c-45ec-9b1d-a6680bee30f7",
+      "slot": "MainTex",
+      "asset": "brush-textures/0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9.png",
+      "size": 1587,
+      "sha256": "0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "DoubleFlat",
+      "aliases": [
+        "DoubleFlat",
+        "DoubleFlat_16"
+      ],
+      "guid": "f4a0550c-332a-4e1a-9793-b71508f4a454",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Drafting",
+      "aliases": [
+        "Drafting",
+        "Drafting_16"
+      ],
+      "guid": "492b36ff-b337-436a-ba5f-1e87ee86747e",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "_16",
+      "aliases": [
+        "_16"
+      ],
+      "guid": "725f4c6a-6427-6524-29ab-da371924adab",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "_16",
+      "aliases": [
+        "_16"
+      ],
+      "guid": "725f4c6a-6427-6524-29ab-da371924adab",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "DuctTape",
+      "aliases": [
+        "DuctTape",
+        "DuctTape_15"
+      ],
+      "guid": "d0262945-853c-4481-9cbd-88586bed93cb",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "DuctTape",
+      "aliases": [
+        "DuctTape",
+        "DuctTape_15"
+      ],
+      "guid": "d0262945-853c-4481-9cbd-88586bed93cb",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "_16",
+      "aliases": [
+        "_16"
+      ],
+      "guid": "84d5bbb2-6634-8434-f8a7-681b576b4664",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "_16",
+      "aliases": [
+        "_16"
+      ],
+      "guid": "84d5bbb2-6634-8434-f8a7-681b576b4664",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "DuctTape",
+      "aliases": [
+        "DuctTape",
+        "DuctTape_0"
+      ],
+      "guid": "3ca16e2f-bdcd-4da2-8631-dcef342f40f1",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "DuctTape",
+      "aliases": [
+        "DuctTape",
+        "DuctTape_0"
+      ],
+      "guid": "3ca16e2f-bdcd-4da2-8631-dcef342f40f1",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Embers",
+      "aliases": [
+        "Embers"
+      ],
+      "guid": "02ffb866-7fb2-4d15-b761-1012cefb1360",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Feather",
+      "aliases": [
+        "Feather",
+        "Feather_16"
+      ],
+      "guid": "a555b809-2017-46cb-ac26-e63173d8f45e",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Fire",
+      "aliases": [
+        "Fire"
+      ],
+      "guid": "cb92b597-94ca-4255-b017-0e3f42f12f9e",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Fire2",
+      "aliases": [
+        "Fire2",
+        "Fire2_16"
+      ],
+      "guid": "53d753ef-083c-45e1-98e7-4459b4471219",
+      "slot": "DisplaceTex",
+      "asset": "brush-textures/da49973f8be5e8718983a453392e6717d784f91924419b4aeb90762a9d1994d2.png",
+      "size": 182,
+      "sha256": "da49973f8be5e8718983a453392e6717d784f91924419b4aeb90762a9d1994d2",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Fire2",
+      "aliases": [
+        "Fire2",
+        "Fire2_16"
+      ],
+      "guid": "53d753ef-083c-45e1-98e7-4459b4471219",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Gouache",
+      "aliases": [
+        "Gouache",
+        "Gouache_16"
+      ],
+      "guid": "1b897b7e-9b76-425a-b031-a867c48df409",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Gouache",
+      "aliases": [
+        "Gouache",
+        "Gouache_16"
+      ],
+      "guid": "1b897b7e-9b76-425a-b031-a867c48df409",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Gouache",
+      "aliases": [
+        "Gouache",
+        "Gouache_16"
+      ],
+      "guid": "4465b5ef-3605-bec4-2b3e-6b04508ddb6b",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Gouache",
+      "aliases": [
+        "Gouache",
+        "Gouache_16"
+      ],
+      "guid": "4465b5ef-3605-bec4-2b3e-6b04508ddb6b",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Guts",
+      "aliases": [
+        "Guts",
+        "Guts_16"
+      ],
+      "guid": "99aafe96-1645-44cd-99bd-979bc6ef37c5",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Guts",
+      "aliases": [
+        "Guts",
+        "Guts_16"
+      ],
+      "guid": "99aafe96-1645-44cd-99bd-979bc6ef37c5",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Highlighter",
+      "aliases": [
+        "Highlighter"
+      ],
+      "guid": "cf019139-d41c-4eb0-a1d0-5cf54b0a42f3",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Hypercolor",
+      "aliases": [
+        "Hypercolor",
+        "Hypercolor_15"
+      ],
+      "guid": "dce872c2-7b49-4684-b59b-c45387949c5c",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Hypercolor",
+      "aliases": [
+        "Hypercolor",
+        "Hypercolor_15"
+      ],
+      "guid": "dce872c2-7b49-4684-b59b-c45387949c5c",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Hypercolor",
+      "aliases": [
+        "Hypercolor",
+        "Hypercolor_0"
+      ],
+      "guid": "e8ef32b1-baa8-460a-9c2c-9cf8506794f5",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Hypercolor",
+      "aliases": [
+        "Hypercolor",
+        "Hypercolor_0"
+      ],
+      "guid": "e8ef32b1-baa8-460a-9c2c-9cf8506794f5",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "HyperGrid",
+      "aliases": [
+        "HyperGrid"
+      ],
+      "guid": "6a1cf9f9-032c-45ec-9b6e-a6680bee32e9",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Icing",
+      "aliases": [
+        "Icing",
+        "Icing_16"
+      ],
+      "guid": "2f212815-f4d3-c1a4-681a-feeaf9c6dc37",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Ink",
+      "aliases": [
+        "Ink",
+        "Ink_15"
+      ],
+      "guid": "f5c336cf-5108-4b40-ade9-c687504385ab",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Ink",
+      "aliases": [
+        "Ink",
+        "Ink_15"
+      ],
+      "guid": "f5c336cf-5108-4b40-ade9-c687504385ab",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "_16",
+      "aliases": [
+        "_16"
+      ],
+      "guid": "7c972c27-d3c2-8af4-7bf8-5d9db8f0b7bb",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "_16",
+      "aliases": [
+        "_16"
+      ],
+      "guid": "7c972c27-d3c2-8af4-7bf8-5d9db8f0b7bb",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Ink",
+      "aliases": [
+        "Ink",
+        "Ink_0"
+      ],
+      "guid": "c0012095-3ffd-4040-8ee1-fc180d346eaa",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Ink",
+      "aliases": [
+        "Ink",
+        "Ink_0"
+      ],
+      "guid": "c0012095-3ffd-4040-8ee1-fc180d346eaa",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Lacewing",
+      "aliases": [
+        "Lacewing",
+        "Lacewing_16"
+      ],
+      "guid": "1cf94f63-f57a-4a1a-ad14-295af4f5ab5c",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Lacewing",
+      "aliases": [
+        "Lacewing",
+        "Lacewing_16"
+      ],
+      "guid": "1cf94f63-f57a-4a1a-ad14-295af4f5ab5c",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Lacewing",
+      "aliases": [
+        "Lacewing",
+        "Lacewing_16"
+      ],
+      "guid": "1cf94f63-f57a-4a1a-ad14-295af4f5ab5c",
+      "slot": "SpecGlossMap",
+      "asset": "brush-textures/da49973f8be5e8718983a453392e6717d784f91924419b4aeb90762a9d1994d2.png",
+      "size": 182,
+      "sha256": "da49973f8be5e8718983a453392e6717d784f91924419b4aeb90762a9d1994d2",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Lacewing",
+      "aliases": [
+        "Lacewing",
+        "Lacewing_16"
+      ],
+      "guid": "1cf94f63-f57a-4a1a-ad14-295af4f5ab5c",
+      "slot": "SpecTex",
+      "asset": "brush-textures/da49973f8be5e8718983a453392e6717d784f91924419b4aeb90762a9d1994d2.png",
+      "size": 182,
+      "sha256": "da49973f8be5e8718983a453392e6717d784f91924419b4aeb90762a9d1994d2",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Leaves2",
+      "aliases": [
+        "Leaves2",
+        "Leaves2_16"
+      ],
+      "guid": "7259cce5-41c1-ec74-c885-78af28a31d95",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Leaves2",
+      "aliases": [
+        "Leaves2",
+        "Leaves2_16"
+      ],
+      "guid": "7259cce5-41c1-ec74-c885-78af28a31d95",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Leaves",
+      "aliases": [
+        "Leaves",
+        "Leaves_0"
+      ],
+      "guid": "ea19de07-d0c0-4484-9198-18489a3c1487",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Leaves",
+      "aliases": [
+        "Leaves",
+        "Leaves_0"
+      ],
+      "guid": "ea19de07-d0c0-4484-9198-18489a3c1487",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Light",
+      "aliases": [
+        "Light"
+      ],
+      "guid": "2241cd32-8ba2-48a5-9ee7-2caef7e9ed62",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "LightWire",
+      "aliases": [
+        "LightWire"
+      ],
+      "guid": "4391aaaa-df81-4396-9e33-31e4e4930b27",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Marbled Rainbow",
+      "aliases": [
+        "Marbled Rainbow",
+        "Marbled Rainbow_16"
+      ],
+      "guid": "c86c058d-1bda-2e94-08db-f3d6a96ac4a1",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Marbled Rainbow",
+      "aliases": [
+        "Marbled Rainbow",
+        "Marbled Rainbow_16"
+      ],
+      "guid": "c86c058d-1bda-2e94-08db-f3d6a96ac4a1",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Marbled Rainbow",
+      "aliases": [
+        "Marbled Rainbow",
+        "Marbled Rainbow_16"
+      ],
+      "guid": "c86c058d-1bda-2e94-08db-f3d6a96ac4a1",
+      "slot": "SpecGlossMap",
+      "asset": "brush-textures/da49973f8be5e8718983a453392e6717d784f91924419b4aeb90762a9d1994d2.png",
+      "size": 182,
+      "sha256": "da49973f8be5e8718983a453392e6717d784f91924419b4aeb90762a9d1994d2",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Marbled Rainbow",
+      "aliases": [
+        "Marbled Rainbow",
+        "Marbled Rainbow_16"
+      ],
+      "guid": "c86c058d-1bda-2e94-08db-f3d6a96ac4a1",
+      "slot": "SpecTex",
+      "asset": "brush-textures/da49973f8be5e8718983a453392e6717d784f91924419b4aeb90762a9d1994d2.png",
+      "size": 182,
+      "sha256": "da49973f8be5e8718983a453392e6717d784f91924419b4aeb90762a9d1994d2",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Marker",
+      "aliases": [
+        "Marker"
+      ],
+      "guid": "429ed64a-4e97-4466-84d3-145a861ef684",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Muscle",
+      "aliases": [
+        "Muscle",
+        "Muscle_16"
+      ],
+      "guid": "f28c395c-a57d-464b-8f0b-558c59478fa3",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Muscle",
+      "aliases": [
+        "Muscle",
+        "Muscle_16"
+      ],
+      "guid": "f28c395c-a57d-464b-8f0b-558c59478fa3",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "MylarTube",
+      "aliases": [
+        "MylarTube",
+        "MylarTube_16"
+      ],
+      "guid": "8e58ceea-7830-49b4-aba9-6215104ab52a",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "NeonPulse",
+      "aliases": [
+        "NeonPulse"
+      ],
+      "guid": "b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "OilPaint",
+      "aliases": [
+        "OilPaint",
+        "OilPaint_15"
+      ],
+      "guid": "f72ec0e7-a844-4e38-82e3-140c44772699",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "OilPaint",
+      "aliases": [
+        "OilPaint",
+        "OilPaint_15"
+      ],
+      "guid": "f72ec0e7-a844-4e38-82e3-140c44772699",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "OilPaint",
+      "aliases": [
+        "OilPaint",
+        "OilPaint_0"
+      ],
+      "guid": "c515dad7-4393-4681-81ad-162ef052241b",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "OilPaint",
+      "aliases": [
+        "OilPaint",
+        "OilPaint_0"
+      ],
+      "guid": "c515dad7-4393-4681-81ad-162ef052241b",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Paper",
+      "aliases": [
+        "Paper",
+        "Paper_15"
+      ],
+      "guid": "f1114e2e-eb8d-4fde-915a-6e653b54e9f5",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Paper",
+      "aliases": [
+        "Paper",
+        "Paper_15"
+      ],
+      "guid": "f1114e2e-eb8d-4fde-915a-6e653b54e9f5",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Paper",
+      "aliases": [
+        "Paper",
+        "Paper_0"
+      ],
+      "guid": "759f1ebd-20cd-4720-8d41-234e0da63716",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Paper",
+      "aliases": [
+        "Paper",
+        "Paper_0"
+      ],
+      "guid": "759f1ebd-20cd-4720-8d41-234e0da63716",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Plasma",
+      "aliases": [
+        "Plasma"
+      ],
+      "guid": "c33714d1-b2f9-412e-bd50-1884c9d46336",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Rain",
+      "aliases": [
+        "Rain",
+        "Rain_16"
+      ],
+      "guid": "03a529e1-f519-3dd4-582d-2d5cd92c3f4f",
+      "slot": "AlphaMask",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Rain",
+      "aliases": [
+        "Rain",
+        "Rain_16"
+      ],
+      "guid": "03a529e1-f519-3dd4-582d-2d5cd92c3f4f",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Rising Bubbles",
+      "aliases": [
+        "Rising Bubbles",
+        "Rising Bubbles_16"
+      ],
+      "guid": "a8147ce1-005e-abe4-88e8-09a1eaadcc89",
+      "slot": "MainTex",
+      "asset": "brush-textures/0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9.png",
+      "size": 1587,
+      "sha256": "0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "ShinyHull",
+      "aliases": [
+        "ShinyHull",
+        "ShinyHull_16"
+      ],
+      "guid": "faaa4d44-fcfb-4177-96be-753ac0421ba3",
+      "slot": "Side",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "SingleSided",
+      "aliases": [
+        "SingleSided",
+        "SingleSided_16"
+      ],
+      "guid": "f0a2298a-be80-432c-9fee-a86dcc06f4f9",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Smoke",
+      "aliases": [
+        "Smoke"
+      ],
+      "guid": "70d79cca-b159-4f35-990c-f02193947fe8",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "SmoothHull",
+      "aliases": [
+        "SmoothHull",
+        "SmoothHull_16"
+      ],
+      "guid": "355b3579-bf1d-4ff5-a200-704437fe684b",
+      "slot": "Side",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Snow",
+      "aliases": [
+        "Snow"
+      ],
+      "guid": "d902ed8b-d0d1-476c-a8de-878a79e3a34c",
+      "slot": "MainTex",
+      "asset": "brush-textures/0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9.png",
+      "size": 1587,
+      "sha256": "0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "SoftHighlighter",
+      "aliases": [
+        "SoftHighlighter"
+      ],
+      "guid": "accb32f5-4509-454f-93f8-1df3fd31df1b",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Sparks",
+      "aliases": [
+        "Sparks",
+        "Sparks_16"
+      ],
+      "guid": "50e99447-3861-05f4-697d-a1b96e771b98",
+      "slot": "MainTex",
+      "asset": "brush-textures/0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9.png",
+      "size": 1587,
+      "sha256": "0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Splatter",
+      "aliases": [
+        "Splatter",
+        "Splatter_15"
+      ],
+      "guid": "8dc4a70c-d558-4efd-a5ed-d4e860f40dc3",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Splatter",
+      "aliases": [
+        "Splatter",
+        "Splatter_0"
+      ],
+      "guid": "7a1c8107-50c5-4b70-9a39-421576d6617e",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "SquarePaper",
+      "aliases": [
+        "SquarePaper",
+        "SquarePaper_16"
+      ],
+      "guid": "2e03b1bf-3ebd-4609-9d7e-f4cafadc4dfa",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "SquarePaper",
+      "aliases": [
+        "SquarePaper",
+        "SquarePaper_16"
+      ],
+      "guid": "2e03b1bf-3ebd-4609-9d7e-f4cafadc4dfa",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Stars",
+      "aliases": [
+        "Stars"
+      ],
+      "guid": "0eb4db27-3f82-408d-b5a1-19ebd7d5b711",
+      "slot": "MainTex",
+      "asset": "brush-textures/0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9.png",
+      "size": 1587,
+      "sha256": "0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Streamers",
+      "aliases": [
+        "Streamers"
+      ],
+      "guid": "44bb800a-fbc3-4592-8426-94ecb05ddec3",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Taffy",
+      "aliases": [
+        "Taffy"
+      ],
+      "guid": "0077f88c-d93a-42f3-b59b-b31c50cdb414",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "TaperedFlat",
+      "aliases": [
+        "TaperedFlat",
+        "TaperedFlat_15"
+      ],
+      "guid": "b468c1fb-f254-41ed-8ec9-57030bc5660c",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "TaperedFlat",
+      "aliases": [
+        "TaperedFlat",
+        "TaperedFlat_0"
+      ],
+      "guid": "c8ccb53d-ae13-45ef-8afb-b730d81394eb",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "TaperedHueShift",
+      "aliases": [
+        "TaperedHueShift",
+        "TaperedHueShift_16"
+      ],
+      "guid": "3d9755da-56c7-7294-9b1d-5ec349975f52",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "TaperedMarker",
+      "aliases": [
+        "TaperedMarker"
+      ],
+      "guid": "d90c6ad8-af0f-4b54-b422-e0f92abe1b3c",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "TaperedMarker_Flat",
+      "aliases": [
+        "TaperedMarker_Flat"
+      ],
+      "guid": "1a26b8c0-8a07-4f8a-9fac-d2ef36e0cad0",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "ThickGeometry",
+      "aliases": [
+        "ThickGeometry",
+        "ThickGeometry_16"
+      ],
+      "guid": "39ee7377-7a9e-47a7-a0f8-0c77712f75d3",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "ThickGeometry",
+      "aliases": [
+        "ThickGeometry",
+        "ThickGeometry_16"
+      ],
+      "guid": "39ee7377-7a9e-47a7-a0f8-0c77712f75d3",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "ThickPaint",
+      "aliases": [
+        "ThickPaint",
+        "ThickPaint_15"
+      ],
+      "guid": "75b32cf0-fdd6-4d89-a64b-e2a00b247b0f",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "ThickPaint",
+      "aliases": [
+        "ThickPaint",
+        "ThickPaint_15"
+      ],
+      "guid": "75b32cf0-fdd6-4d89-a64b-e2a00b247b0f",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "ThickPaint",
+      "aliases": [
+        "ThickPaint",
+        "ThickPaint_0"
+      ],
+      "guid": "fdf0326a-c0d1-4fed-b101-9db0ff6d071f",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "ThickPaint",
+      "aliases": [
+        "ThickPaint",
+        "ThickPaint_0"
+      ],
+      "guid": "fdf0326a-c0d1-4fed-b101-9db0ff6d071f",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "VelvetInk",
+      "aliases": [
+        "VelvetInk"
+      ],
+      "guid": "d229d335-c334-495a-a801-660ac8a87360",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Waveform",
+      "aliases": [
+        "Waveform"
+      ],
+      "guid": "10201aa3-ebc2-42d8-84b7-2e63f6eeb8ab",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "WaveformFFT",
+      "aliases": [
+        "WaveformFFT",
+        "WaveformFFT_16"
+      ],
+      "guid": "d120944d-772f-4062-99c6-46a6f219eeaf",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "WaveformParticles",
+      "aliases": [
+        "WaveformParticles",
+        "WaveformParticles_16"
+      ],
+      "guid": "6a1cf9f9-032c-45ec-9b6e-a6680bee30f7",
+      "slot": "MainTex",
+      "asset": "brush-textures/0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9.png",
+      "size": 1587,
+      "sha256": "0cfe2385e7e0f57d5b638e04bca03c87f421dbb7f25b85987e72bd53c2be1df9",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "WaveformTube",
+      "aliases": [
+        "WaveformTube",
+        "WaveformTube_16"
+      ],
+      "guid": "0f5820df-cb6b-4a6c-960e-56e4c8000eda",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "WetPaint",
+      "aliases": [
+        "WetPaint",
+        "WetPaint_16"
+      ],
+      "guid": "b67c0e81-ce6d-40a8-aeb0-ef036b081aa3",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "WetPaint",
+      "aliases": [
+        "WetPaint",
+        "WetPaint_16"
+      ],
+      "guid": "b67c0e81-ce6d-40a8-aeb0-ef036b081aa3",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "WetPaint",
+      "aliases": [
+        "WetPaint",
+        "WetPaintSingleSided"
+      ],
+      "guid": "dea67637-cd1a-27e4-c9b1-52f4bbcb84e5",
+      "slot": "BumpMap",
+      "asset": "brush-textures/072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5.png",
+      "size": 182,
+      "sha256": "072b54cf18c7b6527f75471c798c9fd23e7ba7163f0a2f02e651f8caa08f30b5",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "WetPaint",
+      "aliases": [
+        "WetPaint",
+        "WetPaintSingleSided"
+      ],
+      "guid": "dea67637-cd1a-27e4-c9b1-52f4bbcb84e5",
+      "slot": "MainTex",
+      "asset": "brush-textures/0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de.png",
+      "size": 1920,
+      "sha256": "0aec22457c79673db85044a01f8972d0f373ca89ff3d8cbf27d3837ff299d3de",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "WigglyGraphite",
+      "aliases": [
+        "WigglyGraphite",
+        "WigglyGraphite_16"
+      ],
+      "guid": "5347acf0-a8e2-47b6-8346-30c70719d763",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "WigglyGraphite",
+      "aliases": [
+        "WigglyGraphite",
+        "WigglyGraphiteSingleSided"
+      ],
+      "guid": "e814fef1-97fd-7194-4a2f-50c2bb918be2",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Wind",
+      "aliases": [
+        "Wind",
+        "Wind_16"
+      ],
+      "guid": "7136a729-1aab-bd24-f8b2-ca88b6adfb67",
+      "slot": "AlphaMask",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    },
+    {
+      "brush": "Wind",
+      "aliases": [
+        "Wind",
+        "Wind_16"
+      ],
+      "guid": "7136a729-1aab-bd24-f8b2-ca88b6adfb67",
+      "slot": "MainTex",
+      "asset": "brush-textures/ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce.png",
+      "size": 217,
+      "sha256": "ac72f80d86acd967ad2466fa05ffffb6a98fd7ad5f4630c570132af78acc5fce",
+      "mimeType": "image/png",
+      "source": "Original procedural contest texture"
+    }
+  ],
+  "unsupported": [
+    {
+      "brush": "_16",
+      "slot": "_MainTex",
+      "source": "Assets/TiltBrush/Assets/X/Brushes/LeakyPen/main.psd"
+    },
+    {
+      "brush": "_16",
+      "slot": "_SecondaryTex",
+      "source": "Assets/TiltBrush/Assets/X/Brushes/LeakyPen/main.psd"
+    }
+  ]
+}

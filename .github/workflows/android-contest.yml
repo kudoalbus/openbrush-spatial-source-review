@@ -1,0 +1,36 @@
+name: PICO contest APK
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'app/**'
+      - 'gradle/**'
+      - 'gradle*'
+      - 'settings.gradle.kts'
+      - 'build.gradle'
+      - '.github/workflows/android-contest.yml'
+permissions:
+  contents: read
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install Android SDK packages
+        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - name: Build from the repository root with a CI version code
+        run: |
+          cat > "$RUNNER_TEMP/versioncode.gradle" <<'GRADLE'
+          allprojects { p ->
+              p.pluginManager.withPlugin('com.android.application') {
+                  p.androidComponents.finalizeDsl { android -> android.defaultConfig.versionCode = 1 }
+              }
+          }
+          GRADLE
+          ./gradlew --no-daemon --console=plain --init-script "$RUNNER_TEMP/versioncode.gradle" assembleRelease --stacktrace
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging app/build/outputs/apk/release/app-release.apk | grep -F "versionCode='1'"

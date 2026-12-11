@@ -1,6 +1,6 @@
 # Asset and license inventory
 
-This source edition contains text files. The project owner approved Apache License 2.0 for project-authored source code. Artwork is managed separately. The rows below identify the actual contents and the decisions for material considered during the review.
+The original review selection under `pico/` contains text files. The Android contest module under `app/` has a separate [runtime asset inventory](CONTEST-ANDROID.md). The project owner approved Apache License 2.0 for project-authored source code. Artwork is managed separately. The rows below identify the actual contents and the decisions for material considered during the review.
 
 | Class | Contents of this edition | Source, credit and release decision |
 | --- | --- | --- |

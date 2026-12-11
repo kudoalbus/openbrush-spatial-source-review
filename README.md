@@ -2,6 +2,18 @@
 
 OpenBrush Spatial explores local editing and native interaction for spatial drawings on PICO and Apple Vision Pro. Open Brush maintainers can inspect the algorithms, run each platform's portable tests and evaluate integration work. The project draws on Open Brush, Tilt Brush and the Open Brush Toolkit, with thanks to their authors and contributors.
 
+## PICO contest Android build
+
+The repository root builds the native spatial painting app for PICO Space Pro. From a clean checkout with JDK 17 and Android SDK Platform 35 installed, run:
+
+```sh
+./gradlew --no-daemon --console=plain assembleRelease
+```
+
+On Windows run `gradlew.bat assembleRelease`. The wrapper selects Gradle 8.13. The output is `app/build/outputs/apk/release/app-release.apk`. The Android application module accepts a versionCode supplied by a CI init script. Its defaults are versionName 1.11-dev and versionCode 12. The evaluation build uses the Android SDK's per-machine debug signing identity. Google Maven, Maven Central, the Gradle distribution and plugin repositories, and the PICO Spatial SDK Maven repository must be reachable on a cold build.
+
+[Contest Android application](app/src/main) · [Public runtime artwork and differences](docs/CONTEST-ANDROID.md). The independent JVM review suite still runs with `./gradlew :test`.
+
 ## Choose a platform
 
 | Platform | Start here | Build and validation scope |

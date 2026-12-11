@@ -1,0 +1,38 @@
+{
+  "0077f88c-d93a-42f3-b59b-b31c50cdb414": {
+    "name": "Taffy",
+    "texture": "main.png",
+    "cutoff": 0.5,
+    "tube": false
+  },
+  "429ed64a-4e97-4466-84d3-145a861ef684": {
+    "name": "Marker",
+    "texture": "maintexture.png",
+    "cutoff": 0.067,
+    "tube": false
+  },
+  "4391385a-cf83-4396-9e33-31e4e4930b27": {
+    "name": "Wire",
+    "texture": "white.png",
+    "cutoff": 0.067,
+    "tube": true
+  },
+  "a8fea537-da7c-4d4b-817f-24f074725d6d": {
+    "name": "UnlitHull_16",
+    "texture": "white.png",
+    "cutoff": 0.5,
+    "tube": false
+  },
+  "d1d991f2-e7a0-4cf1-b328-f57e915e6260": {
+    "name": "DotMarker",
+    "texture": "d1d991f2_maintexture.png",
+    "cutoff": 0.5,
+    "tube": false
+  },
+  "d90c6ad8-af0f-4b54-b422-e0f92abe1b3c": {
+    "name": "TaperedMarker",
+    "texture": "d90c6ad8_maintexture.png",
+    "cutoff": 0.067,
+    "tube": false
+  }
+}
