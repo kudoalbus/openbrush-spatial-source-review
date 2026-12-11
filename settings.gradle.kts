@@ -1,34 +1,35 @@
 pluginManagement {
     repositories {
-        maven { url = uri("https://maven.aliyun.com/repository/google") }
-        maven { url = uri("https://maven.aliyun.com/repository/public") }
         google {
             content {
-                includeGroupByRegex("com\\.android.*")
-                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("com[.]android.*")
+                includeGroupByRegex("com[.]google.*")
                 includeGroupByRegex("androidx.*")
             }
         }
         mavenCentral()
         gradlePluginPortal()
-        maven {
-            url = uri("https://artifact.bytedance.com/repository/Volcengine")
-        }
+        maven("https://maven.aliyun.com/repository/google")
+        maven("https://maven.aliyun.com/repository/public")
     }
 }
+
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
     repositories {
-        maven { url = uri("https://maven.aliyun.com/repository/google") }
-        maven { url = uri("https://maven.aliyun.com/repository/public") }
+        exclusiveContent {
+            forRepository { maven("https://artifact.bytedance.com/repository/Volcengine") }
+            filter { includeGroupByRegex("com[.]pico([.].*)?") }
+        }
         google()
         mavenCentral()
-        maven {
-            url = uri("https://artifact.bytedance.com/repository/Volcengine")
+        maven("https://maven.aliyun.com/repository/google")
+        maven("https://maven.aliyun.com/repository/public")
+        maven("https://artifact.bytedance.com/repository/Volcengine") {
+            name = "PicoTransitiveDependencies"
         }
     }
 }
 
 rootProject.name = "openbrush-spatial-source-review"
-
 include(":app")
